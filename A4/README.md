@@ -76,6 +76,9 @@ A4/
 
 Run the tests: `python -m unittest discover -s tests`
 
+BPMN-diagram
+![A2e](/A2/A2e_exterior_wall_gwp_tool.svg)  
+
 ## Advanced Building Design
 
 ### Design stage (A, B, C or D)
