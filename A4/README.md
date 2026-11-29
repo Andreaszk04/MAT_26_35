@@ -1,15 +1,20 @@
 # A4 – Exterior wall GWP tool
+### About the tool
+Every building project has to assess the environmental impact of the materials it uses, and since BR18 introduced limit values for GWP, this assessment is also a regulatory requirement. Today an LCA is often a time-consuming, separate task. Quantities and material specifications are taken manually from drawings or models and entered into LCA software, which is why the assessment is often done late in the project, when the material choices are already locked.
 
-> Fill in the parts marked **TODO** – they need the group's own A2 use case and project report.
+The aim of the tool is to make LCA easier and faster. It calculates the GWP directly from the IFC model, so the environmental impact of the material choices can be assessed continuously throughout the design, instead of once at the end.
 
-## About the tool
+In short, the tool combines two sources of information:
+- **A spreadsheet** with environmental data (GWP per m³ over 50 years) for general material classes, based on generic EPD data.
+- **The IFC model**, which holds the actual quantities (layer thickness, length, height, volume) and material specifications of the building.
 
-### Problem / claim
-**TODO:** State the claim from the Advanced Building Design report that the tool checks
-(quote it and give the page).
+The tool connects the two by sorting the material names from the model into the material classes in the spreadsheet. The GWP is then calculated as volume × GWP factor for each material, summed for the building and checked against BR18.
 
-### Where the problem was found
-**TODO:** Report name, section and page, and the A2 use case it comes from.
+Because the environmental data is kept in a separate spreadsheet, the tool is not limited to exterior walls or to the current material classes. The same method could assess the GWP of the whole project, provided that:
+1. EPD data for the relevant materials is collected in the spreadsheet, and
+2. the material names in the IFC model can be matched to the classes in the spreadsheet, either through consistent naming or by extending the filter rules.
+
+This makes the tool scalable: the more EPD data is added and the more consistent the material naming in the model, the larger a share of the building's GWP the tool can assess.
 
 ### Description of the tool
 The tool calculates the global warming potential (GWP) of all **exterior walls** in an IFC
@@ -74,10 +79,13 @@ Run the tests: `python -m unittest discover -s tests`
 ## Advanced Building Design
 
 ### Design stage (A, B, C or D)
-**TODO:** Which stage and why.
+Stage B and C. The tool needs exterior walls with material layers and thicknesses, which are first modelled when the design is developed. At the same time, material choices can still be changed in these stages. The tool can then be run again each time the design changes, to follow the GWP through the project.
 
 ### Which subjects might use it?
-**TODO:** e.g. sustainability, architecture, structure.
+- **Sustainability / LCA (materials consultant):** comparing material options and documenting compliance with BR18.
+- **Architecture:** choosing façade and wall build-ups with a lower GWP.
+- **Structural engineering:** seeing the climate impact of load-bearing materials such as concrete, steel and timber.
+- **Project management / client:** using the report as a basis for decisions.
 
 ### What information is required in the model?
 Checked by `exterior_wall_gwp.ids`:
