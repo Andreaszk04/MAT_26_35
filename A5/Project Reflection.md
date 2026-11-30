@@ -49,10 +49,9 @@ To make LCA a continuous part of the design instead of a separate task at the en
 
 ---
 
-## Our process of developing the tutorial (group)
+## Our process of developing the tutorial/tool (group)
 
 **Did the process of the course enable us to answer or define questions we might need later for our thesis?**
-WE NEED TO CHANGE THIS
 Yes, mainly by defining questions rather than answering them. The course showed us where the real problems are when combining BIM and LCA: missing or inconsistent model information, the mapping between model materials and EPD data, and the choice of method. Questions such as *"how much of a building's GWP can be calculated automatically from the model, and how reliable is it?"* are relevant for a thesis in sustainable buildings or energy systems. Broader questions on the tradoffs when implementing openBIM into a workflow are also relevant, such as *"how do we handle strict modelling requirements, when evaluating the functionality and time saving aspects of a tool"*.
 
 **Would we have preferred to have been given less choice in the use cases?**
@@ -61,11 +60,11 @@ It depends, more guidance early on and clearer structures for the course would h
 
 **Was the number of tools ok – should there be more or less?**
 
-✏️ *Agree in the group – draft:* The number was reasonable. Python with IfcOpenShell was the core of our work. BPMN helped us to plan the tool, and IDS was a good way to state what the model must contain. GitHub and Markdown took some time to get used to, but were useful for working together. We used Blender/Bonsai and Speckle the least, and would rather have spent that time on IfcOpenShell and on how to structure a tool. Clearer guidelines for A4 – including the starter template – earlier in the course would have saved us from restructuring our code late in the process.
+The number was reasonable. Python with IfcOpenShell was the core of our work. BPMN helped us to plan the tool, and IDS was a good way to state what the model must contain. GitHub and Markdown took some time to get used to, but were useful for working together. We used Blender/Bonsai and Speckle the least, and would rather have spent that time on IfcOpenShell and on how to structure a tool. Clearer guidelines for A4 – including the starter template – earlier in the course would have saved us from restructuring our code late in the process.
 
 ---
 
-## Summary of the feedback we received on our tutorial (group)
+## Summary of the feedback we received on our tutorial/tool (group)
 
 **Feedback from our peers**
 
@@ -86,8 +85,6 @@ Stage B and C. The tool needs exterior walls with material layers and thicknesse
 ## Our future for advanced use of OpenBIM (individual)
 
 ### Krists Sturmanis
-
-✏️ *Draft – rewrite in your own words.*
 
 **Am I likely to use OpenBIM tools in my thesis?**
 
@@ -122,8 +119,6 @@ In A3 we tried to communicate the structural concepts of communication and stand
 ## Wrap up (individual)
 
 ### Krists Sturmanis
-
-✏️ *Draft – rewrite in your own words.*
 
 I came into the course with experience in BIM from the modelling side: Revit and AutoCAD from my work on infrastructure projects, and Python from my MSc courses. What was new was combining the two.
 
