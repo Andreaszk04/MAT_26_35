@@ -6,7 +6,7 @@
 
 **Group members:**
 - Krists Sturmanis (✏️ sXXXXXX)
-- ✏️ Name (sXXXXXX)
+- Frederik Teisen 
 - ✏️ Name (sXXXXXX)
 
 This reflection ties together the work of the course:
@@ -52,12 +52,12 @@ To make LCA a continuous part of the design instead of a separate task at the en
 ## Our process of developing the tutorial (group)
 
 **Did the process of the course enable us to answer or define questions we might need later for our thesis?**
-
-Yes, mainly by defining questions rather than answering them. The course showed us where the real problems are when combining BIM and LCA: missing or inconsistent model information, the mapping between model materials and EPD data, and the choice of method. Questions such as *"how much of a building's GWP can be calculated automatically from the model, and how reliable is it?"* are relevant for a thesis in sustainable buildings or energy systems.
+WE NEED TO CHANGE THIS
+Yes, mainly by defining questions rather than answering them. The course showed us where the real problems are when combining BIM and LCA: missing or inconsistent model information, the mapping between model materials and EPD data, and the choice of method. Questions such as *"how much of a building's GWP can be calculated automatically from the model, and how reliable is it?"* are relevant for a thesis in sustainable buildings or energy systems. Broader questions on the tradoffs when implementing openBIM into a workflow are also relevant, such as *"how do we handle strict modelling requirements, when evaluating the functionality and time saving aspects of a tool"*.
 
 **Would we have preferred to have been given less choice in the use cases?**
 
-✏️ *Agree in the group – draft:* No, but more guidance early on would have helped. Choosing our own claim from the reports made the tool feel meaningful, because it answered a question from a real design project. At the same time, it took a long time to narrow the scope. We started with GWP, U-value and cost for the whole envelope (A2) and ended with GWP of exterior walls only (A4). Examples of well-scoped use cases from earlier years would have helped us to reach that scope faster.
+It depends, more guidance early on and clearer structures for the course would have helped. Choosing our own claim from the reports made the tool feel meaningful, because it answered a question from a real design project. At the same time, it took a long time to narrow the scope. We started with GWP, U-value and cost for the whole envelope (A2) and ended with GWP of exterior walls only (A4). A better understanding of the structure and data integrated in IFC and the models from the begining(A3), would have made the concept development simpler and less complicated. Examples of well-scoped use cases from earlier years would have helped us to reach that scope faster. 
 
 **Was the number of tools ok – should there be more or less?**
 
@@ -69,10 +69,7 @@ Yes, mainly by defining questions rather than answering them. The course showed 
 
 **Feedback from our peers**
 
-✏️ *Add the feedback you actually received at the presentation, e.g.:*
-1. ✏️ …
-2. ✏️ …
-3. ✏️ …
+We were told that our inclusion of IDS and BCF were good. Furthermore they seemed pleased with our structure and concept.
 
 **Did the tool address the use case we identified?**
 
@@ -100,15 +97,15 @@ My MSc is in Sustainable Energy Systems, so my thesis will most likely focus on 
 
 Yes. When I worked as a junior engineering consultant, I used Revit and AutoCAD, and a lot of time went into transferring information between models, documents and calculations by hand. This course showed me that much of this can be automated when the model is treated as open data. With LCA now a legal requirement in Denmark, I expect tools that calculate GWP directly from the model to become a normal part of design projects.
 
-### ✏️ Name (sXXXXXX)
+### Frederik (sXXXXXX)
 
 **Am I likely to use OpenBIM tools in my thesis?**
 
-✏️
+I think it depends on a lot of factors. Personally I think that, OpenBIM provides a universal and collaborative way of thinking and structuring theory, tools and knowledge within different aspects of the building industry. Essentially I think this means, that regardless of the chosen topic for my thesis, it is important to have a focus collaborativity and accesibility. 
 
 **Am I likely to use OpenBIM tools in my professional life in the next 10 years?**
 
-✏️
+In A3 we tried to communicate the structural concepts of communication and standardization within OpenBIM. I personally think that OpenBIM provides great tools and ways of working independently across focus areas, while effectively being able to reach goals as a team. Therefore I think that I am very likely to use OpenBIM in my professional life.
 
 ### ✏️ Name (sXXXXXX)
 
@@ -138,9 +135,18 @@ In **A3** we wrote a tutorial on the IFC data structure. Explaining classes, pro
 
 In **A5**, looking back, my main takeaway is that the quality of a BIM-based analysis depends more on the information in the model than on the code. That is something I will bring with me into future projects, whether as the one writing the tool or the one delivering the model.
 
-### ✏️ Name (sXXXXXX)
+### Frederik
 
-✏️
+From the beginning I had a pretty good idea of the theory surrounding IFC and OpenBIM, and also practical experience in modelling in Blender with IFC (I have had the OpenBIM course). What I think I was missing, was experience with the collaborative elements of OpenBIM.
+
+A1 and A2 were fairly straightforward since I already had experience in analysing and working with IFC-models in blender. Prior project work also made the interpretation of project-reports manageable.
+
+A3 was more of a challenge. The structure of the assignment was hard to understand, and choosing a topic was confusing. I think we ended up with a respectable tutorial on more broad themes, than a specific tutorial on a tool.
+
+A4 was at it's core fairly well defined. The actual challenge lied in the scoping process. It was initially challenging to fathom all implications and requirements of different tool concepts. Eventually I think we managed and narrowed the idea down to a useful and efficient tool. 
+
+To wrap things up I think, that I have learned that structure of learning processes are important. Freedom within learning can be engaging and 
+a good way to learn by doing. But at it's core I think it requires a common and basic understanding of concepts and processes, that can enable and facilitate a deeper understanding and and work within and around themes and problems.
 
 ### ✏️ Name (sXXXXXX)
 
