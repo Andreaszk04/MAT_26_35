@@ -26,7 +26,7 @@ This reflection ties together the work of the course:
 
 **Our level at the beginning and at the end of the course**
 
-In A2 we each placed ourselves at level 2. We had used BIM as modellers in previous courses and jobs (Revit, AutoCAD), but only through the authoring software. We had never looked at a model as data. By the end of the course we see ourselves one level higher ✏️ *(check the level name in the figure)*. We can open an IFC model with IfcOpenShell, find the information we need in property sets, quantity sets and material layer sets, and build a tool that turns that information into an answer to a design question.
+In A2 we each placed ourselves at level 2. We had used BIM as modellers in previous courses and jobs (Revit, AutoCAD), but only through the authoring software. We had never looked at a model as data. By the end of the course we see ourselves as self learners. We can open an IFC model with IfcOpenShell, find the information we need in property sets, quantity sets and material layer sets, and build a tool that turns that information into an answer to a design question.
 
 **What we learned**
 
