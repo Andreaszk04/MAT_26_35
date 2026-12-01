@@ -7,7 +7,7 @@
 **Group members:**
 - Krists Sturmanis (✏️ sXXXXXX)
 - Frederik Teisen 
-- ✏️ Name (sXXXXXX)
+- Andreas Espensen (s264040)
 
 This reflection ties together the work of the course:
 
@@ -104,17 +104,15 @@ I think it depends on a lot of factors. Personally I think that, OpenBIM provide
 
 In A3 we tried to communicate the structural concepts of communication and standardization within OpenBIM. I personally think that OpenBIM provides great tools and ways of working independently across focus areas, while effectively being able to reach goals as a team. Therefore I think that I am very likely to use OpenBIM in my professional life.
 
-### ✏️ Name (sXXXXXX)
+### Andreas (s264040)
 
 **Am I likely to use OpenBIM tools in my thesis?**
 
-✏️
+Yes, I hope so. I am hoping to write my thesis about absolute sustainability in the built environment in Denmark. Ideally the thesis turns into a 'tool' of sorts that can help the sustainability engineer to make informed decisions, that benefits the planet and its citizens. To develope the tool, I think I need to make it 'openBIM', so everyone in the building industry who might find it useful, can access it.
 
 **Am I likely to use OpenBIM tools in my professional life in the next 10 years?**
 
-✏️
-
----
+Yes, I hope so. Generally, I do think there is a consensus within the building industry that we should be moving towards more openBIM workflows - at least on paper. It is difficult to say where the building industry will be in 10 years, but I do believe that openBIM and IFC will become a more integral part of how we design, construct and manage buildings. Personally, I would also like to work more with the restoration and transformation of existing buildings, as I believe this will become a more common than constructing new buildings from the ground up. I also think that many of the buildings we are constructing today are, in my opinion, not particularly good and don't necessarily reflect our current needs, let alone those of future generations. If we can make building information more accessible through openBIM, I believe we can learn a lot from the existing buildings - both what has worked well and what hasn't. This will hopefully make us able to make even better buildings. 
 
 ## Wrap up (individual)
 
@@ -143,6 +141,14 @@ A4 was at it's core fairly well defined. The actual challenge lied in the scopin
 To wrap things up I think, that I have learned that structure of learning processes are important. Freedom within learning can be engaging and 
 a good way to learn by doing. But at it's core I think it requires a common and basic understanding of concepts and processes, that can enable and facilitate a deeper understanding and and work within and around themes and problems.
 
-### ✏️ Name (sXXXXXX)
+### Andreas (264040)
 
-✏️
+Reflecions on the course in general: Coming into this course, I had some good experince with IFC, BIM and OpenBIM - which I think was helpful. I kind of already knew what, atleast some of the problems with BIM are, and how to accomidate them. I think this was also a key element in the course (with the BoxBuild for example), but i think this could maybe also be more explicit. I think the key to this problem is to use an openBIM workfolw, but Im still unsure how to actually impliment it in my future work life. I think most people in the building industry are aware of this, but I think maybe there should be more emphasis on how to minimize the 'implimintation gap'. That being said, I still I learned a lot and got more experince with openBIM. 
+
+n A1 and A2, we/ I learned how to extract data from IFC models using Python. I found this to be a fun exercise, which I also think is very useful in practice. I also think BPMN was a good way of illustrating what we wanted to develop in our code and which claims we wanted to check. It made it easier to assess what actually needed to be included in the code and to understand the different steps involved. Furthermore, I think it was good that the emphasis was on the information within the model rather than on the model itself. To me, the 3D-visual of a BIM model is more of a visual and geometrical tool rather than an informative one.
+
+In A3 we reflected on a concept we have learned during class, that might be useful for the next semester of students to know. We chose IFC, IDM and BCF, as we thought theese are some good concepts to know before starting the course. This was for me more of a 'learning how to teach' assignment more than it was a technical assignment. I think it is a vital skill to be able to explain a concept or something you have laerned, but it also felt a bit disconnected from the other assignments. Initially we thought we were suppose to explain the idea behind our tool.
+
+In A4, we developed the tool itself - which I wthin turned out pretty well. I think the main 'issue' in this assignment wasn't the code itself, but limit oneself in regards to what the tool should be able to do with the available time. Of course, there is some trial and error to get the code to function, but overall i think we made a tool that is able to do what we hoped it would. Somethin we were discussing about the tool was teh usefulness of it. I think it is important to consider whether the tool provides real value and how it could be used in practice. Does it solve an actual problem, or is it mainly an interesting technical exercise? I think this is important to consider when developing tools like this.
+
+Finally, I think we made a useful tool and we learned a lot along the way. It was interesting to see the guest lectures and how they work with BIM and opeenBIM in practices. Also, I think we discorvered that modelling issues are a hugh problem for tools like this to be resourceful. I think a tool that could actually asses all the modeling issues should be a priority, before extracting and using the information. 
