@@ -5,8 +5,8 @@
 **Focus area:** Materials / LCA
 
 **Group members:**
-- Krists Sturmanis (✏️ sXXXXXX)
-- Frederik Teisen 
+- Krists Sturmanis (s253191)
+- Frederik Teisen (s245345)
 - Andreas Espensen (s264040)
 
 This reflection ties together the work of the course:
@@ -26,7 +26,7 @@ This reflection ties together the work of the course:
 
 **Our level at the beginning and at the end of the course**
 
-In A2 we each placed ourselves at level 2. We had used BIM as modellers in previous courses and jobs (Revit, AutoCAD), but only through the authoring software. We had never looked at a model as data. By the end of the course we see ourselves as self learners. We can open an IFC model with IfcOpenShell, find the information we need in property sets, quantity sets and material layer sets, and build a tool that turns that information into an answer to a design question.
+In A2 we each placed ourselves at level 2. We had used BIM as modellers in previous courses and jobs (Revit, AutoCAD), but only through the software. We had never looked at a model as data. By the end of the course we see ourselves as self learners. We can open an IFC model with IfcOpenShell, find the information we need in property sets, quantity sets and material layer sets, and build a tool that turns that information into an answer to a design question.
 
 **What we learned**
 
@@ -45,22 +45,22 @@ In A2 we each placed ourselves at level 2. We had used BIM as modellers in previ
 
 **How we might use OpenBIM in the future**
 
-To make LCA a continuous part of the design instead of a separate task at the end. A tool like ours can be run every time the model changes and can show early which material choices drive the GWP.
+To make LCA a continuous part of the design instead of a separate task at the end. A tool like ours can be run every time the model changes and can show early which material choices influence the GWP.
 
 ---
 
 ## Our process of developing the tutorial/tool (group)
 
-**Did the process of the course enable us to answer or define questions we might need later for our thesis?**
-Yes, mainly by defining questions rather than answering them. The course showed us where the real problems are when combining BIM and LCA: missing or inconsistent model information, the mapping between model materials and EPD data, and the choice of method. Questions such as *"how much of a building's GWP can be calculated automatically from the model, and how reliable is it?"* are relevant for a thesis in sustainable buildings or energy systems. Broader questions on the tradoffs when implementing openBIM into a workflow are also relevant, such as *"how do we handle strict modelling requirements, when evaluating the functionality and time saving aspects of a tool"*.
+**Did the process of the course enable us to answer or define questions we might need later?**
+Yes, mainly by defining questions rather than answering them. The course showed us where the real problems are when combining BIM and LCA: missing or inconsistent model information, the mapping between model materials and EPD data, and the choice of method. Questions such as *"how much of a building's GWP can be calculated automatically from the model, and how reliable is it?"* are relevant. Broader questions on the tradoffs when implementing openBIM into a workflow are also relevant, such as *"how do we handle strict modelling requirements, when evaluating the functionality and time saving aspects of a tool"*.
 
 **Would we have preferred to have been given less choice in the use cases?**
 
-It depends, more guidance early on and clearer structures for the course would have helped. Choosing our own claim from the reports made the tool feel meaningful, because it answered a question from a real design project. At the same time, it took a long time to narrow the scope. We started with GWP, U-value and cost for the whole envelope (A2) and ended with GWP of exterior walls only (A4). A better understanding of the structure and data integrated in IFC and the models from the begining(A3), would have made the concept development simpler and less complicated. Examples of well-scoped use cases from earlier years would have helped us to reach that scope faster. 
+It depends, more guidance early on and clearer structures for the course would have helped. Choosing our own claim from the reports made the tool feel meaningful, because it answered a question from a real design project. At the same time, it took a long time to narrow the scope. We started with GWP, U-value and cost for the whole thing (A2) and ended with GWP of exterior walls only (A4). A better understanding of the structure and data integrated in IFC and the models from the begining(A3), would have made the concept development simpler and less complicated. Examples of well-scoped use cases from earlier years would have helped us to reach that scope faster. 
 
 **Was the number of tools ok – should there be more or less?**
 
-The number was reasonable. Python with IfcOpenShell was the core of our work. BPMN helped us to plan the tool, and IDS was a good way to state what the model must contain. GitHub and Markdown took some time to get used to, but were useful for working together. We used Blender/Bonsai and Speckle the least, and would rather have spent that time on IfcOpenShell and on how to structure a tool. Clearer guidelines for A4 – including the starter template – earlier in the course would have saved us from restructuring our code late in the process.
+The number was reasonable. Python with IfcOpenShell was the core of our work. BPMN helped us to plan the tool, and IDS was a good way to state what the model must contain. GitHub and Markdown took some time to get used to, but were useful for working together. We used Blender/Bonsai and Speckle the least, and would rather have spent that time on IfcOpenShell and on how to structure a tool. Clearer guidelines for A4, including the starter template, earlier in the course would have saved us from restructuring later in the process.
 
 ---
 
@@ -72,7 +72,7 @@ We were told that our inclusion of IDS and BCF were good. Furthermore they seeme
 
 **Did the tool address the use case we identified?**
 
-Partly. The claim we chose from report 2608 is that new materials will be selected by the lowest GWP while still satisfying the other roles. Our tool calculates the GWP of the exterior walls directly from the IFC model, shows which materials contribute most, lists the materials it could not include, and compares the result with the BR18 limit values. This gives the materials consultant the basis for that decision.
+Partially. The claim we chose from report 2608 is that new materials will be selected by the lowest GWP while still satisfying the other roles. Our tool calculates the GWP of the exterior walls directly from the IFC model, shows which materials contribute most, lists the materials it could not include, and compares the result with the BR18 limit values. This gives the materials consultant the basis for that decision.
 
 The tool does not yet compare alternative materials or "reuse versus replace" scenarios, which is what the claim is ultimately about. Since the environmental data is kept in a separate spreadsheet of material classes, the natural next step is to let the user swap a material class (e.g. a different insulation or brick) and compare the GWP of the alternatives.
 
@@ -84,17 +84,17 @@ Stage B and C. The tool needs exterior walls with material layers and thicknesse
 
 ## Our future for advanced use of OpenBIM (individual)
 
-### Krists Sturmanis
+### Krists Sturmanis (s253191)
 
 **Am I likely to use OpenBIM tools in my thesis?**
 
-My MSc is in Sustainable Energy Systems, so my thesis will most likely focus on energy systems rather than on BIM itself. ✏️ *Adjust to your thesis plans.* However, if it involves buildings – for example their energy demand or embodied carbon – I would consider using IfcOpenShell to take data directly from building models instead of entering it by hand.
+My MSc is in Sustainable Energy Systems, so my thesis will most likely focus on energy systems rather than on BIM itself. However, if it involves buildings – for example their energy demand or embodied carbon – I would consider using IfcOpenShell to take data directly from building models instead of entering it by hand.
 
 **Am I likely to use OpenBIM tools in my professional life in the next 10 years?**
 
 Yes. When I worked as a junior engineering consultant, I used Revit and AutoCAD, and a lot of time went into transferring information between models, documents and calculations by hand. This course showed me that much of this can be automated when the model is treated as open data. With LCA now a legal requirement in Denmark, I expect tools that calculate GWP directly from the model to become a normal part of design projects.
 
-### Frederik (sXXXXXX)
+### Frederik (s245345)
 
 **Am I likely to use OpenBIM tools in my thesis?**
 
@@ -118,15 +118,15 @@ Yes, I hope so. Generally, I do think there is a consensus within the building i
 
 ### Krists Sturmanis
 
-I came into the course with experience in BIM from the modelling side: Revit and AutoCAD from my work on infrastructure projects, and Python from my MSc courses. What was new was combining the two.
+Before this course my experience with BIM was mainly from the modelling side. I had used Revit and AutoCAD when working as a junior engineering consultant, and I knew Python from my MSc courses, but I had never combined the two. I had worked *in* models, but never really worked *with* the information inside them. So for me, the biggest change in this course was starting to see the model as a database rather than a drawing.
 
-In **A1 and A2** I learned to see the building model as data, and we found our claim in report 2608: that new materials should be chosen by their GWP. Drawing the BPMN diagrams made us think about where in the process such a check actually belongs.
+In **A1** and **A2**, I found it interesting how much information can be extracted from an IFC model with just a few lines of Python. Choosing our claim from report 2608 was harder than expected, since many of the claims in the reports were broad and difficult to check with the data actually available in the models. The BPMN diagrams helped a lot, as they forced us to think about where in the design process a GWP check actually belongs and what steps the tool would need.
 
-In **A3** we wrote a tutorial on the IFC data structure. Explaining classes, property sets and quantity sets to others was the point where I really understood how the information is organised – and it was exactly what we needed later for the tool.
+In **A3** we wrote a tutorial on the IFC data structure. Having to explain classes, property sets and quantity sets to others made me realise that I did not understand them as well as I thought. In hindsight, this was probably the assignment where I learned the most about IFC itself, and it turned out to be exactly the knowledge we needed when developing the tool.
 
-**A4** was the most demanding part. Our first versions included roofs and floors, U-values and alternative insulation, and we gradually narrowed the tool down to the GWP of the exterior walls. Most of the work was not the calculation itself, but making the model data usable: matching material names, handling units, and finding walls that were wrongly marked as external. Restructuring the code into the course template also taught me how to make a tool that someone else can run and reuse.
+**A4** was the most demanding part for me. The calculation itself was not the hard part, it is basically volume times a GWP factor. The difficult part was making the model data usable: matching free-text material names to material classes, handling different units within the same model, and discovering walls that were marked as external but clearly were not. It was also a lesson in scoping, since our tool went through several versions before we landed on the GWP of the exterior walls. Restructuring the code into the course template at the end was frustrating at the time, but it taught me how to make a tool that someone else can actually run and reuse.
 
-In **A5**, looking back, my main takeaway is that the quality of a BIM-based analysis depends more on the information in the model than on the code. That is something I will bring with me into future projects, whether as the one writing the tool or the one delivering the model.
+To wrap up, my main takeaway is that a BIM-based analysis is only as good as the information in the model. The code can be correct, and the result can still be wrong if the model is not. I think this is something the industry still struggles with, and something I will bring with me into future projects, both if I am the one writing a tool, and if I am the one delivering the model that someone else's tool depends on.
 
 ### Frederik
 
@@ -141,7 +141,7 @@ A4 was at it's core fairly well defined. The actual challenge lied in the scopin
 To wrap things up I think, that I have learned that structure of learning processes are important. Freedom within learning can be engaging and 
 a good way to learn by doing. But at it's core I think it requires a common and basic understanding of concepts and processes, that can enable and facilitate a deeper understanding and and work within and around themes and problems.
 
-### Andreas (264040)
+### Andreas
 
 Reflecions on the course in general: Coming into this course, I had some good experince with IFC, BIM and OpenBIM - which I think was helpful. I kind of already knew what, atleast some of the problems with BIM are, and how to accomidate them. I think this was also a key element in the course (with the BoxBuild for example), but i think this could maybe also be more explicit. I think the key to this problem is to use an openBIM workfolw, but Im still unsure how to actually impliment it in my future work life. I think most people in the building industry are aware of this, but I think maybe there should be more emphasis on how to minimize the 'implimintation gap'. That being said, I still I learned a lot and got more experince with openBIM. 
 
